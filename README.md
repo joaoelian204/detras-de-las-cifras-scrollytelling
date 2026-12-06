@@ -7,6 +7,14 @@ Proyecto de visualización de datos tipo **scrollytelling** que analiza la evolu
 ![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react)
 ![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite)
 
+<p align="center">
+  <img src="docs/demo.gif" alt="Recorrido por los capítulos de Detrás de las Cifras" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://detras-de-las-cifras-scrollytelling.vercel.app/"><b>🌐 Ver la demo en vivo</b></a>
+</p>
+
 ---
 
 ## 📖 Sobre el proyecto
